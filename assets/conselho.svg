@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Cadastro do Conselho Tutelar</title>
+  <desc id="d">Aplicação web em Flask e SQLite que substituiu um sistema em DOS. Consultas de 10 a 20 minutos passaram para menos de 1 minuto.</desc>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1D6B54"/><stop offset="1" stop-color="#3FB68B"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="228" rx="18" fill="#0F1316" stroke="#2A3238"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="48" y="58" fill="#3FB68B" font-size="13" font-weight="600" letter-spacing="2.5">PROJETO EM DESTAQUE · PREFEITURA DE MOCOCA</text>
+    <text x="48" y="100" fill="#FFFFFF" font-size="32" font-weight="700">Cadastro do Conselho Tutelar</text>
+    <text x="48" y="134" fill="#A7B0B9" font-size="17">Substituiu um sistema em DOS, preso a um único computador,</text>
+    <text x="48" y="158" fill="#A7B0B9" font-size="17">por uma aplicação web usada por todo o setor na rede local.</text>
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">
+      <rect x="48" y="178" width="66" height="26" rx="6" fill="#161B1F" stroke="#2A3238"/><text x="81" y="196" text-anchor="middle" fill="#E9ECEF">Flask</text>
+      <rect x="122" y="178" width="74" height="26" rx="6" fill="#161B1F" stroke="#2A3238"/><text x="159" y="196" text-anchor="middle" fill="#E9ECEF">SQLite</text>
+      <rect x="204" y="178" width="82" height="26" rx="6" fill="#161B1F" stroke="#2A3238"/><text x="245" y="196" text-anchor="middle" fill="#E9ECEF">Tailwind</text>
+    </g>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="780" y="62" fill="#7D8791" font-size="13" font-weight="600" letter-spacing="2">TEMPO POR CONSULTA</text>
+    <text x="780" y="98" fill="#A7B0B9" font-size="15">Antes</text>
+    <rect x="850" y="84" width="300" height="18" rx="4" fill="#E5534B" fill-opacity="0.45"/>
+    <text x="1150" y="122" text-anchor="end" fill="#E5534B" font-size="14" font-weight="600">10–20 min</text>
+    <text x="780" y="160" fill="#A7B0B9" font-size="15">Depois</text>
+    <rect x="850" y="146" width="18" height="18" rx="4" fill="url(#bar)"><animate attributeName="width" values="0;18;18" keyTimes="0;0.15;1" dur="4s" fill="freeze"/></rect>
+    <text x="880" y="160" fill="#3FB68B" font-size="14" font-weight="700">&lt; 1 min</text>
+    <text x="780" y="200" fill="#7D8791" font-size="14">~50 consultas por dia</text>
+  </g>
+</svg>

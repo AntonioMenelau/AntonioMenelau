@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Antonio Menelau</title>
+  <desc id="d">Antonio Menelau, Analista e Desenvolvedor de Sistemas. Python, SQL, PHP e infraestrutura de TI.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern>
+    <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3FB68B" stop-opacity="0.7"/><stop offset="0.55" stop-color="#2A3238" stop-opacity="0.8"/><stop offset="1" stop-color="#3FB68B" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.2" r="0.6"><stop offset="0" stop-color="#1D6B54" stop-opacity="0.45"/><stop offset="1" stop-color="#1D6B54" stop-opacity="0"/></radialGradient>
+    <clipPath id="c1"><rect x="760" y="0" width="0" height="300"><animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.03;0.14;0.92;1" dur="11s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c2"><rect x="760" y="0" width="0" height="300"><animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.16;0.28;0.92;1" dur="11s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c3"><rect x="760" y="0" width="0" height="300"><animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.30;0.42;0.92;1" dur="11s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c4"><rect x="760" y="0" width="0" height="300"><animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.44;0.56;0.92;1" dur="11s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="#0F1316"/>
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="20" stroke="url(#edge)" stroke-width="1.5"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="92" fill="#3FB68B" font-size="15" font-weight="600" letter-spacing="3">ANALISTA E DESENVOLVEDOR DE SISTEMAS</text>
+    <text x="62" y="160" fill="#FFFFFF" font-size="60" font-weight="700" letter-spacing="-1">Antonio Menelau</text>
+    <text x="64" y="202" fill="#A7B0B9" font-size="20">Sistemas, automações e infraestrutura de TI</text>
+    <text x="64" y="238" fill="#7D8791" font-size="16">Mococa/SP · FATEC · desde 2022</text>
+  </g>
+  <g>
+    <rect x="740" y="58" width="400" height="190" rx="12" fill="#161B1F" stroke="#2A3238"/>
+    <circle cx="764" cy="80" r="5" fill="#E5534B"/><circle cx="782" cy="80" r="5" fill="#E0A23A"/><circle cx="800" cy="80" r="5" fill="#3FB68B"/>
+    <line x1="740" y1="98" x2="1140" y2="98" stroke="#2A3238"/>
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15">
+      <g clip-path="url(#c1)"><text x="764" y="132" fill="#7D8791">$ <tspan fill="#E9ECEF">resultados --antes --depois</tspan></text></g>
+      <g clip-path="url(#c2)"><text x="764" y="166" fill="#A7B0B9">consulta  <tspan fill="#E5534B">10–20 min</tspan> → <tspan fill="#3FB68B">&lt; 1 min</tspan></text></g>
+      <g clip-path="url(#c3)"><text x="764" y="196" fill="#A7B0B9">documento <tspan fill="#E5534B">40–50 min</tspan> → <tspan fill="#3FB68B">~5 min</tspan></text></g>
+      <g clip-path="url(#c4)"><text x="764" y="226" fill="#A7B0B9">suporte   <tspan fill="#3FB68B">44 setores</tspan></text></g>
+    </g>
+  </g>
+</svg>
